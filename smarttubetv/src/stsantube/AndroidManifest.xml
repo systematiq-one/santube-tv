@@ -5,4 +5,8 @@
     <!-- 'All files access', in :common since upstream 33.0 for its backups. Google Play Protect is
          wary of apps that ask for it, and SanTube's backups use the app's own folder. -->
     <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" tools:node="remove" />
+
+    <!-- 'Nearby devices', in sharedutils since upstream 33.07 to read the Bluetooth name as the device's name
+         for casting. Nothing asks the user for it, and the name comes from the settings or the model without it. -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" tools:node="remove" />
 </manifest>
